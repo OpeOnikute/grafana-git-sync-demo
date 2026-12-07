@@ -134,7 +134,7 @@
                       "kind": "DataQuery",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "checkout_error_rate_percentt",
+                        "expr": "checkout_error_rate_percentage",
                         "instant": false,
                         "legendFormat": "error rate",
                         "range": true
