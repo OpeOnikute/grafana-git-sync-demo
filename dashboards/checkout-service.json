@@ -111,7 +111,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.4.0-46536838918"
+            "version": "13.4.0-47060409963"
           }
         }
       },
@@ -134,7 +134,7 @@
                       "kind": "DataQuery",
                       "spec": {
                         "editorMode": "code",
-                        "expr": "checkout_error_rate_percent",
+                        "expr": "checkout_error_rate_percentt",
                         "instant": false,
                         "legendFormat": "error rate",
                         "range": true
@@ -200,7 +200,7 @@
                 "wideLayout": true
               }
             },
-            "version": "13.4.0-46536838918"
+            "version": "13.4.0-47060409963"
           }
         }
       }
